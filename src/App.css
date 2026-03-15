@@ -1,0 +1,416 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@300;400;600;700&family=Kablammo&display=swap');
+
+h1, h2, h3 {
+    font-family: 'Fredoka', sans-serif;
+  }
+  
+  body {
+    font-family: 'Nunito', sans-serif;
+  }
+  
+  .accent {
+    font-family: 'Kablammo', cursive;
+  }
+
+  .bigFont{font-size: 6rem}
+  
+  .hw-root {
+    min-height: 100vh;
+    background: #fdf6ee;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .hw-blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.45;
+    pointer-events: none;
+  }
+  .hw-blob-1 { width: 480px; height: 480px; background: #ffd6b0; top: -100px; left: -100px; }
+  .hw-blob-2 { width: 360px; height: 360px; background: #b8e4f5; bottom: -60px; right: 80px; }
+  .hw-blob-3 { width: 260px; height: 260px; background: #c8f0d8; top: 120px; right: 300px; }
+  
+  .hw-dots {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      radial-gradient(circle, #f4a26133 2px, transparent 2px),
+      radial-gradient(circle, #6ec6e633 2px, transparent 2px);
+    background-size: 48px 48px, 72px 72px;
+    background-position: 0 0, 24px 24px;
+  }
+
+  .heroHome {
+    position: relative;
+    z-index: 1;
+  }
+  .hw-logo-sm {
+    font-family: 'Fredoka One', cursive;
+    font-size: 2rem;
+    color: #2d2a26;
+    line-height: 1;
+  }
+  .hw-logo-sm span {
+    color: #f4822a;
+  }
+.hw-logo {
+  font-family: 'Fredoka One', cursive;
+  font-size: 8rem;
+  color: #2d2a26;
+  line-height: 1;
+}
+.hw-logo span {
+  color: #f4822a;
+}
+.hw-action-line {
+  justify-content: center;
+  display: flex;
+  font-size: 5rem;
+  align-items: center;
+  gap: 0.75rem;
+}
+.hw-action-line span{
+  font-size: 3rem
+}
+.hw-earn {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #5a5550;
+}
+.hw-word {
+  font-family: 'Fredoka One', cursive;
+  font-size: 2.2rem;
+  color: #f4822a;
+  animation: wordPop 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes wordPop {
+  from { opacity: 0; transform: translateY(10px) scale(0.85); }
+  to   { opacity: 1; transform: translateY(0)   scale(1); }
+}
+.loginWrapper{height: 50vh}
+.groupMembers{overflow-x: scroll ;}
+.userCardWrapper{min-width: 80px}
+.userCard{width: 100%}
+.heroHeader{height: 100vh}
+
+/*group and user dashboards
+BOTH:*/
+
+
+.profileHeader{background-image: linear-gradient(110deg, #d6eef8 0%, #e8f6fb 45%, #fde9de 100%)}
+.profilePicture{width: 200px; border-radius: 50%; height: 200px; aspect-ratio: 1/1; object-fit: cover;}
+.avatar-img {
+  cursor: pointer;
+  border-radius: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border 0.2s ease;
+  border: 3px solid transparent;
+}
+
+.avatar-img:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
+}
+
+.selected-avatar {
+  border: 3px solid #7aa7ff; /* pastel blue highlight */
+  box-shadow: 0 0 10px rgba(122, 167, 255, 0.6);
+  transform: scale(1.05);
+}
+.avatars{border-radius: 50%; object-fit: cover; aspect-ratio: 1/1; border: 1px solid lightblue; background-color: white;}
+
+.entryLikes .likeNamesHover{
+  
+    opacity:0;
+    background-color: lightblue;
+}
+.formButton{
+  max-height: 50px;
+
+}
+.navbar .container-fluid,
+.navbar .navbar-collapse,
+.navbar .nav {
+  display: flex !important;
+  align-items: center !important;
+}
+.navbar .nav p {
+  margin: 0;
+  padding-right: 1rem;
+  display: flex;
+  align-items: center;
+}
+.entry{
+  min-width: 60vw;
+  min-height: 500px;
+  border-radius: 12px;
+  background:
+    /* tiny fiber speckles */
+    radial-gradient(circle at 20% 30%, rgba(0,0,0,0.06) 0%, transparent 40%),
+    radial-gradient(circle at 70% 60%, rgba(0,0,0,0.05) 0%, transparent 45%),
+
+    /* subtle noise-like grain */
+    repeating-linear-gradient(
+      0deg,
+      rgba(0,0,0,0.015) 0px,
+      rgba(0,0,0,0.015) 1px,
+      rgba(255,255,255,0.02) 1px,
+      rgba(255,255,255,0.02) 2px
+    ),
+
+    /* warm vertical wash */
+    linear-gradient(
+      180deg,
+      #faf7f2 0%,
+      #f3eee7 100%
+    );
+
+  background-blend-mode: multiply, multiply, normal, normal;
+  box-shadow:
+    0 2px 4px rgba(0,0,0,0.08),
+    0 6px 12px rgba(0,0,0,0.05);
+min-height: 300px;}
+.bookshelf{
+  background-image: url('https://www.stockvault.net/data/2021/10/22/288596/preview16.jpg');
+  background-size: cover;
+  background-position: center;
+ 
+  border-bottom: 40px solid transparent;
+  border-image: url('https://www.stockvault.net/data/2021/10/22/288596/preview16.jpg') 30 round;
+  /* 3D illusion */
+  box-shadow:
+    inset 0 -4px 6px rgba(0,0,0,0.4),   /* inner shadow for depth */
+    inset 0 4px 4px rgba(255,255,255,0.25), /* top highlight */
+    0 6px 8px rgba(0,0,0,0.45);         /* drop shadow below shelf */
+}
+
+.book{
+  width: auto;
+  height: 200px;
+  border-radius: 2px 4px 0px 2px;
+  border-top: 1px solid rgba(255,255,255,0.12);    /* light catch on top edge */
+  border-bottom: 1px solid rgba(0,0,0,0.25);       /* weight at bottom */
+  border-right: 1px solid rgba(0,0,0,0.2);         /* pages edge */
+  border-left: none;                               /* binding flush against shelf */
+
+  box-shadow:
+    -3px 0 6px rgba(0,0,0,0.3),                   /* shadow cast left onto shelf */
+    3px 0 3px rgba(0,0,0,0.15),                    /* pages-side shadow */
+    inset 1px 0 3px rgba(255,255,255,0.18),        /* binding ridge highlight */
+    inset -1px 0 4px rgba(0,0,0,0.2),              /* pages-side interior shadow */
+    inset 0 -8px 6px rgba(0,0,0,0.15),            /* bottom wear */
+    inset 0 8px 6px rgba(0,0,0,0.1);              /* top wear */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-weight: bold;
+  font-family: 'Georgia', serif;
+  letter-spacing: 1px;
+  position: relative;
+}
+.book::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0;
+  width: 4px; height: 100%;
+  background: linear-gradient(90deg,
+    rgba(255,255,255,0.25) 0%,
+    rgba(255,255,255,0.05) 100%
+  );
+}
+
+/* Top/bottom edge darkening (wear & depth) */
+.book::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,
+    rgba(0,0,0,0.12) 0%, rgba(0,0,0,0) 12%,
+    rgba(0,0,0,0) 85%, rgba(0,0,0,0.18) 100%
+  );}
+
+.book:hover{
+  transform: translateY(-5px) rotate(180deg);
+  box-shadow:
+  inset 0 0 8px rgba(0,0,0,0.15),
+  0px -10px 2px rgba(0,0,0,0.2);
+}
+
+
+.entryLikes .LikesImg:hover + .likeNamesHover{
+
+    opacity: 1;
+}
+
+.entryContent{
+    max-height: 300px  !important;
+    overflow-y: scroll;}
+.entryBookWrapper {
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #fef6e4, #fff);
+    padding: 20px;
+  }
+  
+  
+
+  .entryPage {
+    height: 100% !important;
+    position: relative;
+    background: #fffdf7;
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow:
+      inset 0 0 15px rgba(0,0,0,0.05),
+      0 3px 8px rgba(0,0,0,0.08);
+    font-family: "Comic Neue", "Comic Sans MS", cursive;
+    line-height: 1.6;
+    border: 3px solid rgba(255, 182, 193, 0.4);
+   
+  }
+  .entryPage:nth-child(odd) {
+    background: #fff7fb;
+  }
+  
+  .entryPage:nth-child(even) {
+    background: #f7fff9;
+  }
+  
+  .entryPage::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 18px;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,0.12), transparent);
+    border-radius: 10px 0 0 10px;
+    pointer-events: none;
+  }
+  
+  .entryPage::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 70px;
+    height: 70px;
+    background: radial-gradient(
+      circle at bottom right,
+      rgba(0,0,0,0.12),
+      transparent 70%
+    );
+    pointer-events: none;
+  }
+  
+  .entryPage.cover {
+    background: linear-gradient(135deg, #ff9ecd, #ff6fb5);
+    color: white;
+    font-weight: bold;
+    font-size: 1.8rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow:
+      inset 0 0 40px rgba(0,0,0,0.25),
+      0 8px 20px rgba(0,0,0,0.25);
+  }
+
+  .GroupUserActions Button{  width: 28px;       
+    height: 28px;
+    padding: 0;           
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;      
+    line-height: 1;       
+    border-radius: 6px; }
+
+    .journal-form {
+      max-width: 80vw;
+      height: 80vh;
+      margin: 2rem auto;
+      padding: 1.75rem 2rem;
+      background: linear-gradient(135deg, #ffeaf4, #e3f3ff);
+      border-radius: 24px;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+      border: 3px dashed #ffd1e6;
+      position: relative;
+    }
+
+    .journal-form textarea.form-control{
+      min-height: 40vh;
+      resize: vertical;
+    }
+    
+    /* little doodle corner */
+    .journal-form::before {
+      content: "✶";
+      position: absolute;
+      top: 10px;
+      right: 18px;
+      font-size: 1.4rem;
+      color: #ff9ac4;
+      transform: rotate(-10deg);
+    }
+    
+    .journal-form label {
+      font-weight: 600;
+      color: #5b4b8a;
+      letter-spacing: 0.03em;
+    }
+    
+    .journal-form .form-control {
+      border-radius: 14px;
+      border: 2px solid #ffd6f0;
+      padding: 0.6rem 0.9rem;
+      background-color: #ffffffcc;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+      font-size: 0.95rem;
+    }
+    
+    .journal-form .form-control:focus {
+      border-color: #ff9ac4;
+      box-shadow: 0 0 0 3px rgba(255, 154, 196, 0.35);
+      transform: translateY(-1px);
+    }
+    
+    /* textarea a bit more “notebooky” */
+    .journal-form textarea.form-control {
+      background-image: linear-gradient(#fbefff 1px, transparent 1px);
+      background-size: 100% 1.8rem;
+    }
+    
+    /* button: bouncy sticker */
+    .journal-form .btn {
+      margin-top: 0.5rem;
+      border-radius: 999px;
+      padding: 0.55rem 1.6rem;
+      background: linear-gradient(135deg, #ff9ac4, #ffc46b);
+      border: none;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      box-shadow: 0 6px 0 #f08aa9;
+      transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.1s ease;
+    }
+    
+    .journal-form .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 0 #f08aa9;
+      filter: brightness(1.05);
+    }
+    
+    .journal-form .btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 3px 0 #f08aa9;
+    }
+    
